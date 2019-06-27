@@ -1,5 +1,5 @@
 
-User
+## User
 
 | column name     | data type | details                    |
 |-----------------|-----------|----------------------------|
@@ -18,7 +18,7 @@ User
 
 
 
-Buisness
+## Buisness
 
 | column name   | data type | details                    |
 |---------------|-----------|----------------------------|
@@ -34,7 +34,7 @@ Buisness
 
 
 
-Reviews
+## Reviews
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
