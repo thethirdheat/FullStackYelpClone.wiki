@@ -38,7 +38,7 @@
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
-| userid      | integer   | not null, primary key |
+| user_id      | integer   | not null, primary key |
 | buisness id | integer   | not null, primary key |
 | rating      | string    | not null              |
 | comment     | string    | not null              |
