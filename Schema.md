@@ -16,6 +16,8 @@ User
 | updated_at      | datetime  | not null                   |
 
 
+
+
 Buisness
 
 | column name     | data type | details                    |
@@ -31,3 +33,15 @@ Buisness
 | session_token   | string    | not null, indexed, unique  |
 | created_at      | datetime  | not null                   |
 | updated_at      | datetime  | not null                   |
+
+
+
+Reviews
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| userid      | integer   | not null, primary key |
+| buisness id | integer   | not null, primary key |
+| rating      | string    | not null              |
+| comment     | string    | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
