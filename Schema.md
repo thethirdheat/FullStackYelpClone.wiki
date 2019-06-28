@@ -1,5 +1,5 @@
 
-## User
+## ``User
 
 | column name     | data type | details                    |
 |-----------------|-----------|----------------------------|
@@ -18,7 +18,7 @@
 
 
 
-## Buisness
+## Business
 
 | column name   | data type | details                    |
 |---------------|-----------|----------------------------|
