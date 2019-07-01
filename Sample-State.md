@@ -1,3 +1,4 @@
+``json
 {
   entities: {
     businesses: {
@@ -52,3 +53,4 @@
   },
   session: { currentUserId: 25 }
 }
+```
