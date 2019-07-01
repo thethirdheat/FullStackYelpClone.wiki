@@ -29,28 +29,15 @@
         username: "McCormiks_Black_Pepper",
       }
     },
-    reviews: {
-      10: {
-        likerId: 11,
-        chirpId: 1,
-      },
-      11: {
-        likerId: 25,
-        chirpId: 1,
-      },
-      12: {
-        likerId: 25,
-        chirpId: 3,
-      },
-    }
+ 
   },
   ui: {
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    login: ["Wrong Login Credentials"],
+    reviewsForm: ["Reviews must have a body"],
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 22 }
 }
 ```
