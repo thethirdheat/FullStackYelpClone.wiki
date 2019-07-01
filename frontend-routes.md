@@ -1,7 +1,7 @@
 #Frontend Routes
 The components will be:
 
-*`Root`
+* `Root`
   *`App`
     *`NavBar`
     *(main component goes here)
