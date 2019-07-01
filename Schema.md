@@ -11,11 +11,13 @@
 | `created_at`      | datetime  | not null                   |
 | `updated_at`      | datetime  | not null                   |
 
-Index at `id`, `username`, and `session_token`
+* index on  `username, unique: true`
+* index on  `email, unique: true`
+* index on session_token, unique: true`
 
 
 
-## Business
+## Businesses
 
 | column name   | data type | details                    |
 |---------------|-----------|----------------------------|
@@ -29,7 +31,8 @@ Index at `id`, `username`, and `session_token`
 | `created_at`    | datetime  | not null                   |
 | `updated_at`    | datetime  | not null                   |
 
-
+* `user_id` references `users`
+* index on `user_id` 
 
 ## Reviews
 
@@ -41,3 +44,7 @@ Index at `id`, `username`, and `session_token`
 | `comment`     | string    | not null              |
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
+
+* `user_id` references `users`
+* `business_id` references `businesses`
+* index on `[user_id`, business_id]`
