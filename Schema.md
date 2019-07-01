@@ -47,4 +47,4 @@
 
 * `user_id` references `users`
 * `business_id` references `businesses`
-* index on `[user_id`, business_id]`
+* index on `[user_id, business_id]`
