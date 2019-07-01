@@ -8,22 +8,22 @@ The components will be:
     * `Footer`
 The following routes, defined in App, will render components between NavBar and Footer.
 
-*`/`
-  *`Hero`
-*`/login`
+* `/`
+  * `Hero`
+* `/login`
 `SessionForm`
-*`/signup`
+* `/signup`
 `SessionForm`
-*`/feed`
+* `/feed`
 `ChirpIndex`
 `ChirpIndexItem`
-*`/users/:userId`
+* `/users/:userId`
 `ProfileComponent`
 `ChirpIndex`
 `ChirpIndexItem`
-*`/chirps/new`
+* `/chirps/new`
 `ChirpForm`
-*`/chirps/:chirpId`
+* `/chirps/:chirpId`
 `ChirpShow`
-*`/chirps/:chirpId/edit`
+* `/chirps/:chirpId/edit`
 `ChirpForm`
