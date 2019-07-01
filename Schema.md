@@ -11,6 +11,7 @@
 | `created_at`      | datetime  | not null                   |
 | `updated_at`      | datetime  | not null                   |
 
+Index at `id`, `username`, and `session_token`
 
 
 
