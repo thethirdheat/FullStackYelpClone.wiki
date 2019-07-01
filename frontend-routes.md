@@ -11,19 +11,26 @@ The following routes, defined in App, will render components between NavBar and 
 * `/`
   * `Hero`
 * `/login`
-`SessionForm`
+
+  * `SessionForm`
 * `/signup`
-`SessionForm`
-* `/feed`
-`ChirpIndex`
-`ChirpIndexItem`
-* `/users/:userId`
-`ProfileComponent`
-`ChirpIndex`
-`ChirpIndexItem`
-* `/chirps/new`
-`ChirpForm`
-* `/chirps/:chirpId`
-`ChirpShow`
-* `/chirps/:chirpId/edit`
-`ChirpForm`
+  * `SessionForm`
+
+* `/business`
+  * `BusinessIndex`
+    * `BusinessIndexItem`
+* `/business/new`
+  * `BusinessForm`
+
+* `/business/:businessId/edit`
+  * `BusinessEditForm`
+
+* `/business/:businessId`
+  * `BusinessComponent`
+  * `ReviewsIndex`
+    * `ReviewIndexItem`
+
+* `/business/:businessId/reviews/`
+  * `ReviewForm`
+* `/business/:businessId/reviews/:reviewId/edit`
+  * `ReviewEditForm` 
