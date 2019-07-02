@@ -1,5 +1,5 @@
 # MVP List
-Feed is a Yelp clone, is a social media application that crowd sources reviews and recommendations of businesses.
+REVW is a Yelp clone, is a social media application that crowd sources reviews and recommendations of businesses.
 
 ## 1. Hosting on Heroku (07/02/2019)
 ## 2. New account creation, login, and guest/demo login (07/03/2019, 2 days)
